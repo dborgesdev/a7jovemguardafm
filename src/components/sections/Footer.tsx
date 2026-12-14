@@ -43,6 +43,20 @@ export function Footer() {
         </h3>
         <div className="flex flex-wrap justify-center items-center gap-4 sm:gap-6">
           <a
+            href="https://a7radios.com.br/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="A7 Rádios — Rádios do Brasil em um só lugar (abre em nova aba)"
+            className="inline-flex items-center justify-center min-w-[105px] min-h-14  p-2 transition-transform duration-200 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+          >
+            <img
+              src={asset("a7-radios-banner.png")}
+              alt="A7 Rádios — Rádios do Brasil em um só lugar"
+              loading="lazy"
+              className="h-auto w-[130px] max-w-full object-contain"
+            />
+          </a>
+          <a
             key="myTuner Radio"
             href="https://mytuner-radio.com/pt/"
             target="_blank"
